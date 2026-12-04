@@ -1,6 +1,6 @@
 # Habit Tracker 📋
 
-A single-file habit tracker web app — track daily habits with categories, streaks, time ranges, and Chart.js analytics.
+A habit tracker web app — track daily habits with categories, streaks, time ranges, and Chart.js analytics.
 
 ## Demo <img width="1448" height="1086" alt="Habit Tracker Dashboard Monitor" src="https://github.com/user-attachments/assets/c7882591-1a96-4a5b-874e-f5543d00b85a" />
 <img width="1448" height="1086" alt="Habit Tracker Dashboard Monitor Mockup" src="https://github.com/user-attachments/assets/1f410061-ea5b-4865-9e7c-48163e57f465" />
@@ -20,3 +20,10 @@ A single-file habit tracker web app — track daily habits with categories, stre
 
 ## Usage
 Just open `index.html` in a browser — no build step or server required.
+
+## Project Structure
+| File | Contains |
+|------|----------|
+| `index.html` | Page structure |
+| `style.css` | Design and responsive layout |
+| `script.js` | App logic, storage and charts |
