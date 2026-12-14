@@ -1,4 +1,4 @@
-/* ==========================================================================
+/* 
    Habit Tracker - Styles
 
    1. Variables & base
@@ -15,7 +15,7 @@
    ========================================================================== */
 
 
-/* 1. Variables & base ====================================================== */
+/* 1. Variables & base*/
 
 :root {
   --purple: #7C3AED;
@@ -59,7 +59,7 @@ select {
 }
 
 
-/* 2. Background doodles ==================================================== */
+/* 2. Background doodles  */
 
 .bg-pattern,
 .bg-doodles {
@@ -96,7 +96,7 @@ select {
 .doodle-squiggle{ bottom: 5%;  left: 38%;   width: 50px; height: 30px; animation-delay: 2.2s; }
 
 
-/* 3. Header ================================================================ */
+/* 3. Header */
 
 .header {
   position: sticky;
@@ -194,7 +194,7 @@ select {
 }
 
 
-/* 4. Layout ================================================================ */
+/* 4. Layout */
 
 .main {
   position: relative;
@@ -213,7 +213,7 @@ select {
 }
 
 
-/* 5. Stat cards ============================================================ */
+/* 5. Stat cards */
 
 .stats {
   display: grid;
@@ -281,7 +281,7 @@ select {
 }
 
 
-/* 6. Add habit bar ========================================================= */
+/* 6. Add habit bar  */
 
 .add-bar {
   display: flex;
@@ -376,7 +376,7 @@ select {
 }
 
 
-/* 7. Habit table (tracker page) ============================================ */
+/* 7. Habit table (tracker page)  */
 
 .table-wrap {
   position: relative;
@@ -588,7 +588,7 @@ select {
 }
 
 
-/* 8. Charts page =========================================================== */
+/* 8. Charts page */
 
 .charts-grid {
   display: grid;
@@ -622,7 +622,7 @@ canvas {
 }
 
 
-/* 9. Summary page ========================================================== */
+/* 9. Summary page */
 
 .summary-table {
   width: 100%;
@@ -692,7 +692,7 @@ canvas {
 }
 
 
-/* 10. Animations =========================================================== */
+/* 10. Animation */
 
 .fade-in {
   animation: fade-in .3s ease;
@@ -709,7 +709,7 @@ canvas {
 }
 
 
-/* 11. Responsive =========================================================== */
+/* 11. Responsive  */
 
 /* Tablet */
 @media (max-width: 900px) {
