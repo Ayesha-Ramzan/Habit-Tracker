@@ -12,7 +12,7 @@
    ========================================================================== */
 
 
-/* 1. Constants ============================================================= */
+/* 1. Constants */
 
 const CATEGORIES = {
   health:   { label: 'Health',   color: '#10B981', bg: '#D1FAE5', text: '#065F46' },
@@ -45,7 +45,7 @@ const STORAGE_CHECKS = 'ht2-checks';
 const ONE_DAY_MS = 24 * 60 * 60 * 1000;
 
 
-/* 2. State ================================================================= */
+/* 2. State  */
 
 let habits = [];              // [{ id, name, cat, start, end, created }]
 let checks = {};              // { "habitId-year-month-day": true }
@@ -55,7 +55,7 @@ let scrollToToday = true;     // scroll the table to today on next render
 const charts = {};            // active Chart.js instances
 
 
-/* 3. Helpers =============================================================== */
+/* 3. Helpers  */
 
 const $ = id => document.getElementById(id);
 
@@ -105,7 +105,7 @@ function escapeHtml(text) {
 }
 
 
-/* 4. Storage =============================================================== */
+/* 4. Storage */
 
 function loadData() {
   try {
@@ -127,7 +127,7 @@ function saveData() {
 }
 
 
-/* 5. Calculations ========================================================== */
+/* 5. Calculations  */
 
 // Consecutive checked days ending today (or yesterday)
 function getCurrentStreak(habitId) {
@@ -197,7 +197,7 @@ function countHabitsDoneOn(date) {
 }
 
 
-/* 6. Actions =============================================================== */
+/* 6. Actions */
 
 function addHabit() {
   const nameInput = $('habit-name');
@@ -267,7 +267,7 @@ function showPage(name) {
 }
 
 
-/* 7. Rendering ============================================================= */
+/* 7. Rendering  */
 
 function renderAll() {
   $('month-label').textContent = `${MONTHS[viewDate.getMonth()]} ${viewDate.getFullYear()}`;
@@ -329,7 +329,7 @@ function progressBar(value, color) {
     </div>`;
 }
 
-/* --- Tracker page --------------------------------------------------------- */
+/* Tracker page */
 
 function renderTracker() {
   renderStats('tracker-stats');
@@ -425,7 +425,7 @@ function dayCell(habit, date, color) {
     </div>`;
 }
 
-/* --- Charts page ---------------------------------------------------------- */
+/* Charts page */
 
 // Replaces any previous chart on the same canvas
 function drawChart(canvasId, config) {
@@ -555,7 +555,7 @@ function drawWeeklyChart(days) {
   });
 }
 
-/* --- Summary page --------------------------------------------------------- */
+/*  Summary page */
 
 function renderSummary() {
   renderStats('summary-stats');
@@ -596,7 +596,7 @@ function summaryRow(habit, index) {
 }
 
 
-/* 8. Events & startup ====================================================== */
+/* 8. Events & startup*/
 
 function bindEvents() {
   document.querySelectorAll('.nav button').forEach(button => {
